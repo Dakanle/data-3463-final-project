@@ -58,3 +58,40 @@ Postings: 149 -> 137 after removing 12 titles that matched "data" but aren't dat
 Wages: hourly wages converted to yearly using 1,950 hours (37.5 h x 52 weeks). Province rows kept so they can be used when a region is N/A.
 
 Column definitions are in docs/data_dictionary.md.
+
+## Charts (04_visualize)
+
+### Chart 1 - Skills by role heatmap (figures/skill_heatmap.png)
+
+Shows the % of postings for each role that mention each of the 16 skills. Uses the 123 cleaned postings (42 analyst, 35 engineer, 46 scientist).
+
+What it shows:
+- SQL is asked for in all three roles (70-83%), so it's the base skill for any data job.
+- Analysts stand out for reporting tools: Power BI (52%), Tableau (29%) and Excel (26%). Engineers and scientists rarely mention these.
+- Engineers stand out for cloud and big data tools: Python (91%), Spark (60%), Azure (60%), Databricks (57%) and AWS (43%).
+- Scientists stand out for statistics (76%) and machine learning (57%), and Python is almost always there (89%).
+- Python is in about 90% of engineer and scientist postings but only 60% of analyst postings.
+
+So the roles share SQL, but each one has its own set of tools on top of it.
+
+Limits:
+- Skills come from a keyword search of the description, so a skill written another way can be missed.
+- Only 35-46 postings per role, and almost all are mid or senior level.
+
+### Chart 2 - Posted salary vs Job Bank median (figures/salary_vs_jobbank.png)
+
+Each dot is one posting. Its height is the posted salary divided by the Job Bank median wage for that role in that province. 1.0 means the posting pays the same as the typical wage. This chart needs both sources: the salary comes from the API and the median comes from the scraped wage pages.
+
+What it shows:
+- Most postings pay more than the Job Bank median. Only 5 of 34 are at or below it.
+- The typical posting pays about 1.3-1.4 times the median (analyst 1.42, engineer 1.33, scientist 1.40).
+- A few postings pay 2-3 times the median, mostly engineer and scientist jobs.
+
+Why the gap is probably this big:
+- Our postings are mostly mid and senior jobs. The Job Bank median includes everyone in the job, juniors too.
+- The Job Bank wages are from 2024-2025 and the postings are from Nov 2026.
+- Engineer and scientist share one wage table (NOC 21211), so their medians are the same.
+
+Limits:
+- Only 34 postings have both a salary and a provincial wage (10-13 per role), so this is a small sample.
+- 12 salaries were in USD and converted at an approximate rate of 1.40.
