@@ -130,7 +130,7 @@ JB-15735570,data engineer,21223,Data Engineer - Intermediate,,"Edmonton, AB",Edm
 JB-15734814,data analyst,21211,Data Analyst,,"Orillia, ON",Orillia,ON,Kitchener–Waterloo–Barrie Region,2026-07-22,70000.0,CAD,,,,Full time,1,1,2026-07
 JB-15681167,data analyst,21211,"Senior Specialist, Data Modeler (Microsoft",senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-07-01,97246.0,CAD,,,,Full time,1,1,2026-07
 JB-15685764,data engineer,21211,data engineer,,"Toronto, ON",Toronto,ON,Toronto Region,2026-07-03,165000.0,CAD,,,,Full time,1,1,2026-07
-JB-15751796,data scientist,21222,RQ6 - Data Analytical Specialist Scientist - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-07-27,26260.0,CAD,,,,Full time,1,1,2026-07
+JB-15751796,data scientist,21222,RQ6 - Data Analytical Specialist Scientist - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-07-27,,,,,,Full time,1,1,2026-07
 JB-15723064,data analyst,21211,Analyste de données,,"Montréal, QC",Montréal,QC,Montréal Region,2026-07-17,70000.0,CAD,,,,Full time,1,1,2026-07
 JB-15755911,data analyst,21211,Data Analyst,,"Concord, ON",Concord,ON,Toronto Region,2026-07-31,70500.0,CAD,,,,Full time,1,1,2026-07
 JB-15751744,data engineer,21211,Senior Data Engineer - GCP,senior,ON,,ON,,2026-07-29,100000.0,CAD,,,,Full time,1,1,2026-07
@@ -212,7 +212,7 @@ JB-15816301,data analyst,21221,business data analyst,,"St. Thomas, ON",St. Thoma
 JB-15779543,data scientist,21210,Senior Data Scientist,senior,"Waterloo, ON",Waterloo,ON,Kitchener–Waterloo–Barrie Region,2026-08-09,104325.0,CAD,,,,Full time,1,1,2026-08
 JB-15779529,data scientist,21311,Data Scientist,,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-09,117500.0,CAD,,,,Full time,1,1,2026-08
 JB-15806617,data scientist,21211,"Consultant, Data Scientist (Cortex AI)",,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-20,96000.0,CAD,,,,Full time,1,1,2026-08
-JB-15827818,data scientist,21222,RQ0 - Data Analytical Specialist Scientist - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-27,26260.0,CAD,,,,Full time,1,1,2026-08
+JB-15827818,data scientist,21222,RQ0 - Data Analytical Specialist Scientist - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-27,,,,,,Full time,1,1,2026-08
 JB-15760296,data analyst,21223,data analyst - informatics and systems,,"Montréal, QC",Montréal,QC,Montréal Region,2026-08-03,65000.0,CAD,,,,Full time,1,1,2026-08
 JB-15771721,data engineer,21211,Senior Data Engineer,senior,"Markham, ON",Markham,ON,Toronto Region,2026-08-06,105000.0,CAD,,,,Full time,1,1,2026-08
 JB-15767646,data analyst,21211,Data Analyst,,"Etobicoke, ON",Etobicoke,ON,Toronto Region,2026-08-05,78574.0,CAD,,,,Full time,1,1,2026-08
@@ -238,7 +238,7 @@ JB-15829855,data scientist,21211,data scientist,,"Bowmanville, ON",Bowmanville,O
 JB-15776464,data engineer,21211,data engineer,,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-06,85000.0,CAD,,,,Full time,1,1,2026-08
 JB-15776448,data engineer,21211,"Senior Data Engineer, Temporary",senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-10,,,,,,Part time,1,1,2026-08
 JB-15814514,data engineer,55109,Data Engineer - AI Model Evaluator,,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-23,156000.0,CAD,,,,Part time,1,1,2026-08
-JB-15821396,data engineer,21231,RQ8 - DataOps Cloud Data Engineer - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-26,26260.0,CAD,,,,Full time,1,1,2026-08
+JB-15821396,data engineer,21231,RQ8 - DataOps Cloud Data Engineer - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-26,,,,,,Full time,1,1,2026-08
 JB-15827919,data analyst,21221,Data Analyst cum Business Analyst,,"Toronto, ON",Toronto,ON,Toronto Region,2026-08-27,140000.0,CAD,,,,Full time,1,1,2026-08
 JB-15779683,data analyst,21211,Network Engineer,,"Richmond Hill, ON",Richmond Hill,ON,Toronto Region,2026-08-09,101400.0,CAD,,,,Full time,1,1,2026-08
 JB-15783581,data analyst,21223,Data Analyst - Power BI,,"Saint-Laurent, QC",Saint-Laurent,QC,Montréal Region,2026-08-11,135837.0,CAD,,,,Full time,1,1,2026-08
@@ -262,7 +262,7 @@ JB-15807151,data analyst,21223,database analyst OR information technology (IT) d
 JB-15902460,data analyst,63102,Financial Data Analyst,,"Abbotsford, BC",Abbotsford,BC,Lower Mainland–Southwest Region,2026-09-24,82500.0,CAD,,,,Full time,1,1,2026-09
 JB-15846544,data analyst,21211,Senior Data Analyst,senior,"Ottawa, ON",Ottawa,ON,Ottawa Region,2026-09-03,102950.0,CAD,,,,Full time,1,1,2026-09
 JB-15888515,data scientist,21211,lead data scientist,senior,"Mississauga, ON",Mississauga,ON,Toronto Region,2026-09-20,95000.0,CAD,"College, CEGEP or other non-university certificate or diploma from a program of 1 year to 2 years",2 years to less than 3 years,2.0,Full time,1,0,2026-09
-JB-15883228,data scientist,21211,RQ3 - Data Scientist - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-09-18,26260.0,CAD,,,,Full time,1,1,2026-09
+JB-15883228,data scientist,21211,RQ3 - Data Scientist - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-09-18,,,,,,Full time,1,1,2026-09
 JB-15838932,data scientist,21211,data scientist,,"Laval, QC",Laval,QC,Laval Region,2026-09-01,88735.0,CAD,Master's degree,3 years to less than 5 years,3.0,Full time,1,0,2026-09
 JB-15860572,data scientist,21211,data scientist,,"Montréal, QC",Montréal,QC,Montréal Region,2026-09-10,112125.0,CAD,,,,Full time,1,1,2026-09
 JB-15915390,data analyst,21223,Decision Support Analyst,,"Vancouver, BC",Vancouver,BC,Lower Mainland–Southwest Region,2026-09-29,102960.0,CAD,,,,Full time,1,1,2026-09
@@ -309,7 +309,7 @@ JB-15917805,data analyst,21223,Analyste BI (Int.) - Ville de Québec,,"Brossard,
 JB-15911424,data analyst,21223,database analyst OR information technology (IT) data analyst,,"Brossard, QC",Brossard,QC,Montérégie Region,2026-09-28,60000.0,CAD,,,,Full time,3,1,2026-09
 JB-15899244,data engineer,21211,Data Engineer - Senior,senior,"Edmonton, AB",Edmonton,AB,Edmonton Region,2026-09-23,120000.0,CAD,,,,Full time,1,1,2026-09
 JB-15851022,data engineer,21211,data engineer,,"Mississauga, ON",Mississauga,ON,Toronto Region,2026-09-05,77000.0,CAD,"College, CEGEP or other non-university certificate or diploma from a program of 1 year to 2 years",1 year to less than 2 years,1.0,Full time,1,0,2026-09
-JB-15895345,data scientist,21211,data scientist,,"Toronto, ON",Toronto,ON,Toronto Region,2026-09-22,68250.0,CAD,,,,Full time,1,1,2026-09
+JB-15895345,data scientist,21211,data scientist,,"Toronto, ON",Toronto,ON,Toronto Region,2026-09-22,,,,,,Full time,1,1,2026-09
 JB-15915972,data analyst,21223,Pilote de solution (Int.) - Ville de Québec,,"Brossard, QC",Brossard,QC,Montérégie Region,2026-09-29,60000.0,CAD,,,,Full time,3,1,2026-09
 JB-15914522,data analyst,21223,Pilote de solution (Sr.) - Ville de Montréal et environ,senior,"Brossard, QC",Brossard,QC,Montérégie Region,2026-09-29,60000.0,CAD,,,,Full time,3,1,2026-09
 JB-15862954,data engineer,21211,data engineer,,"Ottawa, ON",Ottawa,ON,Ottawa Region,2026-09-10,84192.0,CAD,Bachelor's degree,3 years to less than 5 years,3.0,Full time,1,0,2026-09
@@ -332,7 +332,7 @@ JB-16007532,data analyst,21223,data analyst - informatics and systems,,"Dartmout
 JB-15939332,data analyst,62100,Customer Data Analyst - EN 055,,"Ottawa, ON",Ottawa,ON,Ottawa Region,2026-10-06,76035.0,CAD,,,,Full time,1,1,2026-10
 JB-15988795,data scientist,,"Senior Data Scientist, Economics & AI",senior,"Ottawa, ON",Ottawa,ON,Ottawa Region,2026-10-23,111051.0,CAD,,,,,1,1,2026-10
 JB-15946059,data scientist,21211,data scientist,,"Mississauga, ON",Mississauga,ON,Toronto Region,2026-10-08,120000.0,CAD,,,,Full time,1,1,2026-10
-JB-16006596,data scientist,21222,RQ3 - Data Analytical Specialist Scientist - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-30,26260.0,CAD,,,,Full time,1,1,2026-10
+JB-16006596,data scientist,21222,RQ3 - Data Analytical Specialist Scientist - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-30,,,,,,Full time,1,1,2026-10
 JB-15920660,data engineer,21211,data engineer,,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-01,165000.0,CAD,,,,Full time,1,1,2026-10
 JB-15921335,data analyst,21222,Traffic Modelling & Data Analyst Specialist,,"Montréal, QC",Montréal,QC,Montréal Region,2026-10-01,105000.0,CAD,,,,Full time,1,1,2026-10
 JB-15990878,data analyst,21211,big data analyst,,"Regina, SK",Regina,SK,Regina–Moose Mountain Region,2026-10-23,80623.0,CAD,,,,Full time,1,1,2026-10
@@ -363,12 +363,12 @@ JB-15932726,data engineer,,Data Science Engineer (#26119),,"Ottawa, ON",Ottawa,O
 JB-15995560,data scientist,21211,data scientist,,"Waterloo, ON",Waterloo,ON,Kitchener–Waterloo–Barrie Region,2026-10-26,96000.0,CAD,Master's degree,3 years to less than 5 years,3.0,Full time,1,0,2026-10
 JB-15942745,data scientist,21211,Data Scientist (Machine Learning and AI),,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-08,110500.0,CAD,,,,Full time,1,1,2026-10
 JB-15942786,data engineer,21211,Sr. Data Platform Engineer,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-08,145000.0,CAD,,,,Full time,1,1,2026-10
-JB-15981489,data engineer,21231,RQ6 - DataOps Cloud Data Engineer - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-20,26260.0,CAD,,,,Full time,1,1,2026-10
+JB-15981489,data engineer,21231,RQ6 - DataOps Cloud Data Engineer - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-20,,,,,,Full time,1,1,2026-10
 JB-16002914,data analyst,21221,"Data Business Analyst - PL SQL, T-SQL & Data Warehousing",,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-28,120000.0,CAD,,,,Full time,1,1,2026-10
 JB-16015265,data scientist,21211,data scientist,,"Laval, QC",Laval,QC,Laval Region,2026-10-31,88735.0,CAD,,,,Full time,1,1,2026-10
 JB-15921118,data analyst,21223,Planificateur au contrôle de projet (PCO) (Sr.) - Ville de Québec,senior,"Brossard, QC",Brossard,QC,Montérégie Region,2026-10-01,60000.0,CAD,,,,Full time,3,1,2026-10
-JB-15971836,data engineer,21231,RQ6 - DataOps Cloud Data Engineer - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-16,26260.0,CAD,,,,Full time,1,1,2026-10
-JB-16002904,data scientist,21211,Senior Data Scientist - AI Expert,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-29,39000.0,CAD,,,,Part time,1,1,2026-10
+JB-15971836,data engineer,21231,RQ6 - DataOps Cloud Data Engineer - Senior,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-16,,,,,,Full time,1,1,2026-10
+JB-16002904,data scientist,21211,Senior Data Scientist - AI Expert,senior,"Toronto, ON",Toronto,ON,Toronto Region,2026-10-29,,,,,,Part time,1,1,2026-10
 JB-15979902,data analyst,21211,Data Analyst,,"Longueuil, QC",Longueuil,QC,Montérégie Region,2026-10-20,77500.0,CAD,,,,Full time,1,1,2026-10
 JB-16009159,data engineer,21211,data engineer,,"Vancouver, BC",Vancouver,BC,Lower Mainland–Southwest Region,2026-10-30,105000.0,CAD,,,,Full time,1,1,2026-10
 JB-15921258,data analyst,21223,Planificateur au contrôle de projet (PCO) (Int.) - Ville de Montréal,,"Brossard, QC",Brossard,QC,Montérégie Region,2026-10-01,60000.0,CAD,,,,Full time,3,1,2026-10
