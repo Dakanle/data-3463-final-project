@@ -53,7 +53,7 @@ One row = one Jobicy RSS posting after cleaning. Descriptions are not saved.
 One row = one job posting from any of the three posting sources. Columns shared with postings_clean.csv mean the same thing. A blank means the source does not provide the value.
 
 - id (text): TheirStack id; "JB-" + Job Bank snapshot ID; "JC-" + short hash of the Jobicy link
-- source (text): TheirStack API, Job Bank open data or Jobicy RSS
+- posting_source (text): where the posting came from: TheirStack API, Job Bank open data or Jobicy RSS
 - text_source (text): "full text" or "no description"
 - noc (text): for Job Bank, the code on the posting; for the other sources, assigned from the role
 - seniority (text): TheirStack label; for other sources taken from the title, blank if the title doesn't say
@@ -61,10 +61,11 @@ One row = one job posting from any of the three posting sources. Columns shared 
 - salary_annual_cad (decimal): yearly salary in CAD
 - city (text): city name. For TheirStack, the first part of the location text
 - market (text): Calgary, Rest of Alberta or Rest of Canada. Blank if the province is unknown, or the posting is in Alberta with no city
-- prov_wage_low, prov_wage_median, prov_wage_high (decimal): yearly provincial wage for the role (web scraping)
-- wage_ratio (decimal): salary_annual_cad / prov_wage_median
+- jobbank_wage_low, jobbank_wage_median, jobbank_wage_high (decimal): yearly provincial wage for the role, from the scraped Job Bank wage pages
+- wage_source (text): "Job Bank (web scraping)" when the posting got a provincial wage, blank otherwise
+- wage_ratio (decimal): salary_annual_cad / jobbank_wage_median
 - econ_region (text): economic region (Job Bank only)
-- region_wage_median (decimal): yearly regional median wage for the role (Job Bank only, blank where the wage page shows N/A)
+- jobbank_region_wage_median (decimal): yearly regional median wage for the role (Job Bank only, blank where the wage page shows N/A)
 - education_min (text): Job Bank education level
 - experience_level (text): Job Bank experience text
 - years_exp_min (integer): minimum years read from experience_level; under 1 year = 0
