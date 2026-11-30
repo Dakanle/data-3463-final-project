@@ -1,0 +1,5 @@
+# Large or licence-restricted downloads (rebuilt by 01_acquire)
+data/raw/jobbank/*.csv
+data/raw/jobbank/*.part
+data/clean/jobbank.sqlite
+data/raw/jobicy/*.xml
