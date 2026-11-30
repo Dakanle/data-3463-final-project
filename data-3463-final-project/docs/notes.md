@@ -95,3 +95,69 @@ Why the gap is probably this big:
 Limits:
 - Only 34 postings have both a salary and a provincial wage (10-13 per role), so this is a small sample.
 - 12 salaries were in USD and converted at an approximate rate of 1.40.
+
+
+## Database / SQL - Job Bank open data
+
+Source: "Job Postings Advertised on Canada's National Job Bank Website", Open Government portal, one CSV per month.
+https://open.canada.ca/data/en/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072
+
+Pulled on Nov 30, 2026. Months used: May 2026 to Oct 2026 (6 monthly files, 44-52 MB each).
+
+How it works (01_acquire, section 3):
+1. The portal's catalogue API (CKAN package_show) lists the monthly files. We keep the 6 newest English CSVs. If the API fails, the notebook uses links copied from the dataset page on Nov 29, 2026.
+2. Each CSV is downloaded unchanged to data/raw/jobbank/, with 20 seconds between requests.
+3. The CSVs are loaded into SQLite (data/clean/jobbank.sqlite, table `postings`, 20 of the file's columns, indexed on NOC and province). The notebook detects each file's encoding and separator and matches columns by header name.
+4. SQL queries check row counts per month, then pull rows whose title looks like a data job, keeping one copy of each posting ID (ROW_NUMBER). Saved to data/clean/jobbank_postings.csv.
+
+Raw CSVs and the database are not on GitHub because of their size. To rebuild, run section 3 with refresh_jobbank = True.
+
+Cleaning (02_clean, section 3): role from the job title (same three roles and non-data exclusions as the API postings), repeats removed (same title, city, province, date and pay), salary converted to yearly CAD (midpoint; hourly x 1,950; values outside $25,000-$500,000 blanked), seniority from the title, minimum years from the experience text.
+
+Integration (03_integrate, section 3): SQL left joins to the scraped wages, by role + province and by role + economic region.
+
+Fix made on Nov 30, 2026: the Job Bank files name the region column "Economic  Region" (two spaces), so the loader first found no region at all. The header matching now collapses repeated spaces.
+
+Results:
+- Rows loaded into SQLite: 322,348. Data job rows pulled: 504. After cleaning: 374 (169 analyst, 123 engineer, 82 scientist). 504 -> 380 after the role rules, -> 374 after removing repeats.
+- With salary: 367 (98%). Calgary: 8. Got a regional wage: 340 (91%); all 374 got a provincial wage.
+
+Problems / limitations:
+- No job descriptions, so no skill flags (the skill columns are blank, not False).
+- No employer names or posting links, so we can't tell whether a Job Bank posting is also in the API data.
+- NOC codes don't map one-to-one to our titles.
+- The remote and hybrid columns are left blank (we did not use the file's telework column).
+- Licence: Open Government Licence - Canada. Required credit: "Contains information licensed under the Open Government Licence - Canada."
+
+
+## Technique beyond class - Jobicy RSS feed
+
+Source: https://jobicy.com/jobs/feed. Rules: https://jobicy.com/jobs-rss-feed and https://github.com/Jobicy/remote-jobs-api (read Nov 29, 2026).
+
+Snapshots taken on: Nov 30, 2026 (one day).
+
+How it works (01_acquire, section 4): four filtered feed requests (geo=canada, alone and with tag = data analyst / data engineer / data scientist), 5 seconds apart, at most once a day. Each XML response is saved unchanged in data/raw/jobicy/ with the date in its name.
+
+Cleaning (02_clean, section 4): parse each <item> with xml.etree, strip HTML from the description with BeautifulSoup, remove repeats by link, keep postings open to Canada with a data analyst / engineer / scientist title, then apply the same 16 skill keyword rules as the API postings.
+
+Results: 472 items in 4 files -> 359 unique postings -> 16 kept (2 analyst, 7 engineer, 7 scientist). 0 removed in 03_integrate as already in the API data.
+
+Terms: the feed rules allow using listings if Jobicy stays credited as the source and the link to each posting is kept, with automated pulls no more than once an hour. Jobicy's general Terms of Service (updated Sep 2026) are stricter about copying and storing site material, so we rely only on the official feed, do not put the raw XML on GitHub, and do not include descriptions in the dataset.
+
+Problems / limitations:
+- Remote jobs only, and only what is in the feed on the days we pulled it.
+- Few postings match our three roles.
+- No province, so no wage comparison. Salary is not extracted from the feed.
+
+
+## Charts - Chart 3 (figures/jobbank_salary_by_market.png)
+
+Posted yearly salary of Job Bank postings, by role, for Calgary, the rest of Alberta and the rest of Canada. Each dot is one posting; the line is the median (groups of 5 or more).
+
+What it shows:
+- Data analyst: Calgary median $88k (6 postings), rest of Alberta $93k (8), rest of Canada $80k (154).
+- Data engineer: Calgary has only 2 postings (about $91k and $104k), too few for a median. Rest of Alberta and rest of Canada both $120k (9 and 107).
+- Data scientist: no Calgary postings. Rest of Alberta and rest of Canada both $97k (6 and 75).
+- Calgary has only 8 Job Bank data postings in 6 months, so we can't say Calgary pays more or less. Alberta analyst postings sit a little above the rest of Canada, but the groups are small.
+
+Note: chart 1 now includes the Jobicy postings as well as the API postings. Chart 2 still uses API postings only.
