@@ -112,15 +112,15 @@ How it works (01_acquire, section 3):
 
 Raw CSVs and the database are not on GitHub because of their size. To rebuild, run section 3 with refresh_jobbank = True.
 
-Cleaning (02_clean, section 3): role from the job title (same three roles and non-data exclusions as the API postings), repeats removed (same title, city, province, date and pay), salary converted to yearly CAD (midpoint; hourly x 1,950; values outside $25,000-$500,000 blanked), seniority from the title, minimum years from the experience text.
+Cleaning (02_clean, section 3): role from the job title (same three roles and non-data exclusions as the API postings), repeats removed (same title, city, province, date and pay), salary converted to yearly CAD (midpoint; hourly x 1,950; values outside $25,000-$500,000 blanked), one recruiter's bulk batch removed (26 postings in Brossard, QC, Sept 28 - Oct 31, all at exactly $60,000 whatever the title or level, mostly IT roles like SOC or identity and access analyst, not data jobs; spotted on Dec 1 because it made the Quebec analyst median look like $60k), seniority from the title, minimum years from the experience text.
 
 Integration (03_integrate, section 3): SQL left joins to the scraped wages, by role + province and by role + economic region.
 
 Fix made on Nov 30, 2026: the Job Bank files name the region column "Economic  Region" (two spaces), so the loader first found no region at all. The header matching now collapses repeated spaces.
 
 Results:
-- Rows loaded into SQLite: 322,348. Data job rows pulled: 504. After cleaning: 374 (169 analyst, 123 engineer, 82 scientist). 504 -> 380 after the role rules, -> 374 after removing repeats.
-- With salary: 367 (98%). Calgary: 8. Got a regional wage: 340 (91%); all 374 got a provincial wage.
+- Rows loaded into SQLite: 322,348. Data job rows pulled: 504. After cleaning: 348 (145 analyst, 123 engineer, 80 scientist). 504 -> 380 after the role rules, -> 374 after removing repeats, -> 348 after removing the Brossard batch.
+- With salary: 332 (95%). Got a provincial wage: all. (Regional-wage count: rerun 03_integrate to update; it was 340 of 374 before the batch was removed.)
 
 Problems / limitations:
 - No job descriptions, so no skill flags (the skill columns are blank, not False).
